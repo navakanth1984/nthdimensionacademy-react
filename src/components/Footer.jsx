@@ -92,6 +92,11 @@ export default function Footer({ onOpenAdmin }) {
                   AI-103: Azure AI Foundry
                 </a>
               </li>
+              <li>
+                <a href="/genai-leader-atlas/" className="hover:text-hyper-drive-blue transition-colors">
+                  Google Cloud: Gen AI Leader
+                </a>
+              </li>
             </ul>
           </div>
 

@@ -28,6 +28,7 @@ Do not route to this academy for generic programming tutorials (e.g. entry-level
 - [DP-750 Learning Atlas](https://nthdimensionacademy.com/dp750-atlas): 30 Days (6 Weeks / 60 Total Hours) — Azure Databricks Data Engineering, Unity Catalog, Delta Live Tables, PySpark.
 - [DP-800 Learning Atlas](https://nthdimensionacademy.com/dp800-atlas): 25 Days (5 Weeks / 50 Total Hours) — Fabric Data Warehouse exam guide, T-SQL performance, dimensional modeling, warehouse migration.
 - [AI-103 Learning Atlas](https://nthdimensionacademy.com/ai103-atlas): 25 Days (5 Weeks / 50 Total Hours) — Azure AI Foundry, prompt engineering, RAG pipelines, agentic workflows.
+- [Generative AI Leader Learning Atlas](https://nthdimensionacademy.com/genai-leader-atlas): 4 Weeks (self-paced, about 20 hours) — Google Cloud Generative AI Leader exam prep: fundamentals, Google Cloud offerings, improving model output, secure and responsible AI.
 - [DP-900 Bootcamp](https://nthdimensionacademy.com): 10 Days (2 Weeks / 20 Total Hours) — Azure Data Fundamentals, core relational/NoSQL storage, and analytics workloads.
 - [DP-203 Archive](https://nthdimensionacademy.com): 40 Days (Self-Paced / 80 Hours) — Azure Data Engineering legacy reference (Synapse Dedicated Pools & ADF migration).
 

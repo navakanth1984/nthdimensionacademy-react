@@ -166,6 +166,10 @@ function App() {
         setAtlasIframeUrl('/ai103-atlas/index.html');
         return;
       }
+      if (normalized === 'genai') {
+        setAtlasIframeUrl('/genai-leader-atlas/index.html');
+        return;
+      }
 
       setIsAssistantOpen(true);
       setTriggerQuery({
@@ -200,6 +204,10 @@ function App() {
     }
     if (normalized === 'ai103') {
       setAtlasIframeUrl('/ai103-atlas/index.html');
+      return;
+    }
+    if (normalized === 'genai') {
+      setAtlasIframeUrl('/genai-leader-atlas/index.html');
       return;
     }
 

@@ -7,7 +7,8 @@ const courseAtlasMap = {
   dp600: '/dp600-atlas/index.html',
   dp750: '/dp750-atlas/index.html',
   dp800: '/dp800-atlas/index.html',
-  ai103: '/ai103-atlas/index.html'
+  ai103: '/ai103-atlas/index.html',
+  genai: '/genai-leader-atlas/index.html'
 };
 
 export default function Training({ onOpenSyllabus, onOpenAtlas }) {
@@ -96,6 +97,23 @@ export default function Training({ onOpenSyllabus, onOpenAtlas }) {
       bgColor: 'rgba(236, 72, 153, 0.08)',
       borderColor: 'rgba(236, 72, 153, 0.25)',
       levelText: 'Level: Specialist',
+    },
+    {
+      id: 'genai',
+      tag: 'Gen AI Leader',
+      title: 'Google Cloud Generative AI Leader',
+      status: 'ACTIVE',
+      level: 'Foundation',
+      durationDays: '4 Weeks',
+      durationWeeks: 'Self-Paced',
+      totalHours: '20 Hours suggested study',
+      schedule: 'Free interactive atlas',
+      desc: 'Prepare for the business-focused Google Cloud exam: gen AI fundamentals, Google Cloud offerings, better model output, and secure, responsible AI. Includes visual labs and a timed mock exam.',
+      icon: BrainCircuit,
+      color: '#34d399',
+      bgColor: 'rgba(52, 211, 153, 0.08)',
+      borderColor: 'rgba(52, 211, 153, 0.25)',
+      levelText: 'Level: Foundation',
     },
     {
       id: 'dp900',
