@@ -444,6 +444,48 @@ const syllabusData = {
       }
     ]
   },
+  genai: {
+    trustPill: "GENERATIVE AI LEADER STUDY PATH",
+    title: "Google Cloud Generative AI Leader",
+    status: "active",
+    statusText: "Active",
+    exam: "Gen AI Leader",
+    credential: "Google Cloud Certified: Generative AI Leader",
+    level: "Foundation",
+    cost: "$99 USD",
+    durationDays: "4 Weeks",
+    durationWeeks: "Self-Paced",
+    totalHours: "20 Hours (suggested study)",
+    schedule: "Self-paced, about 5 hours a week",
+    timeline: [
+      { week: "Week 1", days: "Domain 1", title: "Fundamentals of Gen AI", desc: "Core concepts, data, the five layers, and Google's foundation models.", lab: "Five layers, ML lifecycle" },
+      { week: "Week 2", days: "Domain 2", title: "Google Cloud's Gen AI Offerings", desc: "Match each offering to a user and a need, and see how agents use tools.", lab: "Offering picker, agent loop" },
+      { week: "Week 3", days: "Domain 3", title: "Improving Model Output", desc: "Prompting, grounding, sampling and monitoring.", lab: "Grounding, prompt builder" },
+      { week: "Week 4", days: "Domain 4", title: "Business Strategy and Mock Exam", desc: "Strategy, secure AI and responsible AI, then a timed mock exam.", lab: "Impact calculator" }
+    ],
+    weights: [
+      { topic: "Fundamentals of gen AI", weight: "~30%" },
+      { topic: "Google Cloud's gen AI offerings", weight: "~35%" },
+      { topic: "Techniques to improve gen AI model output", weight: "~20%" },
+      { topic: "Business strategies for a successful gen AI solution", weight: "~15%" }
+    ],
+    description: [
+      "The exam is open to any job role, with or without hands-on technical experience. It has 50 to 60 multiple choice questions in 90 minutes.",
+      "The free atlas covers all four domains with 10 visual labs, a 50-question mock exam weighted like the real one, and PDF and Word study guides."
+    ],
+    tracks: [
+      { title: "Domain 1: Fundamentals of Gen AI", desc: "AI and ML concepts, data quality, the gen AI landscape, and Gemini, Gemma, Imagen and Veo." },
+      { title: "Domain 2: Google Cloud's Gen AI Offerings", desc: "Gemini app, Gemini Enterprise, Customer Engagement Suite, Agent Platform and agent tooling." },
+      { title: "Domain 3: Improving Model Output", desc: "Model limitations, prompt engineering, grounding, RAG and sampling settings." },
+      { title: "Domain 4: Business Strategy", desc: "Choosing and measuring solutions, the Secure AI Framework, and responsible AI." }
+    ],
+    labs: [
+      { num: "LAB 01", title: "Which Google Offering Fits?", desc: "Answer a few questions and narrow nine offerings down to one." },
+      { num: "LAB 02", title: "What Grounding Changes", desc: "Compare answers with no grounding, your own documents, and Google Search." },
+      { num: "LAB 03", title: "Temperature and Top-p", desc: "Move the sliders and watch word choices shift." },
+      { num: "LAB 04", title: "Inside an Agent's Reasoning Loop", desc: "Step through how an agent reasons, picks a tool and checks the result." }
+    ]
+  },
   dp900: {
     trustPill: "DP-900 CURRICULUM",
     title: "Azure Data Fundamentals",
@@ -573,7 +615,8 @@ const courseAtlasMap = {
   dp600: '/dp600-atlas/index.html',
   dp750: '/dp750-atlas/index.html',
   dp800: '/dp800-atlas/index.html',
-  ai103: '/ai103-atlas/index.html'
+  ai103: '/ai103-atlas/index.html',
+  genai: '/genai-leader-atlas/index.html'
 };
 
 export default function SyllabusModal({ isOpen, courseId, onClose, onBeginAscent }) {
